@@ -82,7 +82,7 @@ export function ParkMapScreen({
               src={DAEGU_EMBLEM_URL}
               alt="대구대공원 로고"
               fallbackType="emblem"
-              className="h-7 w-auto object-contain block shrink-0"
+              className="h-10 w-auto object-contain block shrink-0"
             />
             <h1 className="font-title text-title-md text-light-primary whitespace-nowrap">
               안내
