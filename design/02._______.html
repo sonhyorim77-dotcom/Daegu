@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대구대공원 — 누구와 함께 오셨나요?</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="94e65c5859d1e7d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-blue': '#78B4E8',
+        'sky-blue-soft': '#E8F2FF',
+        'park-green': '#79B34B',
+        'park-green-soft': '#EBF5E0',
+        'accent': '#ED8739',
+        'on-accent': '#191C20',
+        'accent-soft': '#FFEDE4',
+        'light-primary': '#1D71AC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F2FF',
+        'light-on-primary-container': '#003354',
+        'light-surface': '#FAFAF7',
+        'light-on-surface': '#191C20',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EFF1F6',
+        'light-on-surface-variant': '#44474B',
+        'light-outline': '#74777C',
+        'light-outline-variant': '#DCE3ED',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jua"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <main class="min-h-screen w-full max-w-[390px] mx-auto px-page-margin py-gutter-lg flex flex-col justify-between bg-light-surface">
+    <!-- Sticky Top Brand Bar -->
+    <header class="sticky top-0 z-30 -mx-page-margin -mt-gutter-lg px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+      <a href="../01-splash/Splash.html" class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPzWDMZUkObm6FPGI3hNDvKUgTPBhM7FCWfDltrrMDZixDs5RVq4ZWEG3JHi7C5zUxrSAPVbfJFZOhrGOFGf2m8thqjM-dn6eONZfcNl_toJsGkgSu0TAtVinlCNkqFiqbJbVo_C9hkD6NTuV8AuvZOZyjyE72X9vDhiVED8kV4bQflHqJjuq-QCDl_mVsQEXrPSh3LwR1XCK04HIXDVaLu2l4g3O-KNJKUVaom-D49Avllv3GwQ" alt="대구대공원 로고" class="w-7 h-7 object-contain block shrink-0" data-stitch-original-src="9e527a78ee67a827===../../images/daegu-emblem.png">
+        <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">대구대공원</span>
+      </a>
+      <!-- COMPONENT: button-secondary -->
+      <a href="../04-recommended-course/RecommendedCourse.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span data-design-text-token="label-sm">건너뛰기</span>
+      </a>
+    </header>
+
+    <!-- Single Question + Option Cards -->
+    <section class="w-full flex flex-col gap-gutter-lg my-auto py-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+          누구와 함께<br>오셨나요?
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          함께하는 분에 맞춰 걷기 좋은 구역을 골라드릴게요.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-gutter-md" role="radiogroup" aria-label="동행자 선택">
+        <!-- Option 1: Family with kids (selected by default) -->
+        <!-- COMPONENT: card-interactive-selected -->
+        <button type="button" data-companion="family" data-component-id="card-interactive-selected" data-component-type="card" data-component-variant="interactive" aria-pressed="true" class="option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-primary-container p-gutter-md border-2 border-light-primary shadow-sm transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="option-icon w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">family_restroom</span>
+          </span>
+          <span class="flex-1 min-w-0">
+            <span class="block font-title text-title-md text-light-on-primary-container" data-design-text-token="title-md">아이와 함께 가족</span>
+            <span class="block font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">동물의 왕국과 완만한 산책로 중심</span>
+          </span>
+          <span class="option-check material-symbols-outlined text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        </button>
+
+        <!-- Option 2: Friends or partner -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-companion="friends" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" aria-pressed="false" class="option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="option-icon w-12 h-12 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group</span>
+          </span>
+          <span class="flex-1 min-w-0">
+            <span class="block font-title text-title-md text-light-on-surface" data-design-text-token="title-md">친구 또는 연인</span>
+            <span class="block font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">중앙 호수와 동물 밸리 포토 스팟</span>
+          </span>
+          <span class="option-check material-symbols-outlined text-light-outline" aria-hidden="true">radio_button_unchecked</span>
+        </button>
+
+        <!-- Option 3: Pet -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-companion="pet" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" aria-pressed="false" class="option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="option-icon w-12 h-12 rounded-full bg-accent-soft text-on-accent flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+          </span>
+          <span class="flex-1 min-w-0">
+            <span class="block font-title text-title-md text-light-on-surface" data-design-text-token="title-md">반려동물과 함께</span>
+            <span class="block font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">반려동물 테마파크와 숲길 코스</span>
+          </span>
+          <span class="option-check material-symbols-outlined text-light-outline" aria-hidden="true">radio_button_unchecked</span>
+        </button>
+
+        <!-- Option 4: Alone -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-companion="alone" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" aria-pressed="false" class="option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="option-icon w-12 h-12 rounded-full bg-park-green-soft text-light-on-surface flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">directions_walk</span>
+          </span>
+          <span class="flex-1 min-w-0">
+            <span class="block font-title text-title-md text-light-on-surface" data-design-text-token="title-md">혼자서 여유롭게</span>
+            <span class="block font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">휴레스트존과 호수 주변 힐링 산책</span>
+          </span>
+          <span class="option-check material-symbols-outlined text-light-outline" aria-hidden="true">radio_button_unchecked</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Bottom Page Indicator Dots & Next Button -->
+    <footer class="w-full flex items-center justify-between pt-gutter-md">
+      <div class="flex items-center gap-gutter-sm" aria-label="온보딩 3단계 중 1단계">
+        <span class="w-6 h-2.5 rounded-full bg-light-primary"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+      </div>
+
+      <!-- COMPONENT: button-primary -->
+      <a href="../03-duration/Duration.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+        <span data-design-text-token="label-lg">다음</span>
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.option-card');
+      function selectCard(target) {
+        cards.forEach(function (card) {
+          var isSelected = card === target;
+          card.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          var check = card.querySelector('.option-check');
+          if (isSelected) {
+            card.className = 'option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-primary-container p-gutter-md border-2 border-light-primary shadow-sm transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+            if (check) {
+              check.textContent = 'check_circle';
+              check.className = 'option-check material-symbols-outlined text-light-primary';
+              check.style.fontVariationSettings = "'FILL' 1";
+            }
+          } else {
+            card.className = 'option-card w-full text-left flex items-center gap-gutter-md rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+            if (check) {
+              check.textContent = 'radio_button_unchecked';
+              check.className = 'option-check material-symbols-outlined text-light-outline';
+              check.style.fontVariationSettings = "'FILL' 0";
+            }
+          }
+        });
+        try {
+          localStorage.setItem('dgp_companion', target.getAttribute('data-companion') || 'family');
+        } catch (e) {}
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          selectCard(card);
+        });
+      });
+
+      try {
+        var saved = localStorage.getItem('dgp_companion');
+        if (saved) {
+          var match = document.querySelector('[data-companion="' + saved + '"]');
+          if (match) selectCard(match);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

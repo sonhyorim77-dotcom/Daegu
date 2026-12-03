@@ -1,0 +1,8 @@
+{
+  "name": "대구대공원 산책 안내",
+  "description": "대구대공원 동행자·시간별 맞춤 산책 코스 추천, 인터랙티브 안내 지도 및 QR 스탬프 투어 모바일 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

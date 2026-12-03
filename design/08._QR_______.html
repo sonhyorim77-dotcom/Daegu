@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대구대공원 — QR 스탬프 투어</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="94e65c5859d1e7d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-blue': '#78B4E8',
+        'sky-blue-soft': '#E8F2FF',
+        'park-green': '#79B34B',
+        'park-green-soft': '#EBF5E0',
+        'accent': '#ED8739',
+        'on-accent': '#191C20',
+        'accent-soft': '#FFEDE4',
+        'light-primary': '#1D71AC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F2FF',
+        'light-on-primary-container': '#003354',
+        'light-surface': '#FAFAF7',
+        'light-on-surface': '#191C20',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EFF1F6',
+        'light-on-surface-variant': '#44474B',
+        'light-outline': '#74777C',
+        'light-outline-variant': '#DCE3ED',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jua"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <main class="min-h-screen w-full max-w-[390px] mx-auto px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-lg bg-light-surface">
+    <!-- Sticky Top Brand & Contextual Header -->
+    <header class="sticky top-0 z-30 -mx-page-margin -mt-gutter-lg px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <a href="../05-park-map/ParkMap.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="지도로 돌아가기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <a href="../05-park-map/ParkMap.html" class="flex items-center gap-gutter-xs">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPzWDMZUkObm6FPGI3hNDvKUgTPBhM7FCWfDltrrMDZixDs5RVq4ZWEG3JHi7C5zUxrSAPVbfJFZOhrGOFGf2m8thqjM-dn6eONZfcNl_toJsGkgSu0TAtVinlCNkqFiqbJbVo_C9hkD6NTuV8AuvZOZyjyE72X9vDhiVED8kV4bQflHqJjuq-QCDl_mVsQEXrPSh3LwR1XCK04HIXDVaLu2l4g3O-KNJKUVaom-D49Avllv3GwQ" alt="대구대공원 로고" class="w-7 h-7 object-contain block shrink-0" data-stitch-original-src="9e527a78ee67a827===../../images/daegu-emblem.png">
+          <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">대구대공원</span>
+        </a>
+      </div>
+      <span id="stamp-progress" class="px-gutter-md py-gutter-xs rounded-full bg-accent-soft text-on-accent font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 / 4 완료</span>
+    </header>
+
+    <!-- Title & Progress Summary -->
+    <section class="w-full flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">밸리 스탬프 투어</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          각 구역 안내판의 QR을 스캔해 4개의 스탬프를 모두 모아보세요.
+        </p>
+      </div>
+
+      <!-- 2x2 Stamp Grid -->
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <!-- Stamp 1: 웰컴센터 (collected - orange) -->
+        <button type="button" data-stamp="welcome" data-collected="true" class="stamp-card rounded-lg bg-accent-soft p-gutter-md border-2 border-accent flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change">
+          <span class="stamp-icon w-14 h-14 rounded-full bg-accent text-on-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+          </span>
+          <span class="font-title text-title-md text-on-accent" data-design-text-token="title-md">웰컴센터</span>
+          <span class="stamp-status font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">획득 완료</span>
+        </button>
+
+        <!-- Stamp 2: 그린밸리 (collected - green) -->
+        <button type="button" data-stamp="green" data-collected="true" class="stamp-card rounded-lg bg-park-green-soft p-gutter-md border-2 border-park-green flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change">
+          <span class="stamp-icon w-14 h-14 rounded-full bg-park-green text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+          </span>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">그린밸리</span>
+          <span class="stamp-status font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">획득 완료</span>
+        </button>
+
+        <!-- Stamp 3: 블루밸리 (pending - blue) -->
+        <button type="button" data-stamp="blue" data-collected="false" class="stamp-card rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change hover:border-light-primary">
+          <span class="stamp-icon w-14 h-14 rounded-full bg-sky-blue-soft text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">qr_code_scanner</span>
+          </span>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">블루밸리</span>
+          <span class="stamp-status font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">QR 스캔 대기</span>
+        </button>
+
+        <!-- Stamp 4: 레드밸리 (pending - red) -->
+        <button type="button" data-stamp="red" data-collected="false" class="stamp-card rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change hover:border-red-500">
+          <span class="stamp-icon w-14 h-14 rounded-full bg-red-50 text-red-600 flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">qr_code_scanner</span>
+          </span>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">레드밸리</span>
+          <span class="stamp-status font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">QR 스캔 대기</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Reward Banner & Scan CTA -->
+    <footer class="w-full flex flex-col gap-gutter-md pt-gutter-sm">
+      <div class="rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex items-center gap-gutter-md">
+        <span class="w-10 h-10 rounded-full bg-accent-soft text-on-accent flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">redeem</span>
+        </span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          4개 모두 모으면 웰컴센터에서 대구대공원 기념 뱃지를 드려요.
+        </p>
+      </div>
+
+      <!-- COMPONENT: button-accent -->
+      <button id="scan-qr-btn" type="button" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+        <span data-design-text-token="label-lg">QR 스탬프 찍기</span>
+      </button>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.stamp-card');
+      var progressEl = document.getElementById('stamp-progress');
+      var scanBtn = document.getElementById('scan-qr-btn');
+
+      var collectedStyles = {
+        welcome: {
+          card: 'stamp-card rounded-lg bg-accent-soft p-gutter-md border-2 border-accent flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change',
+          icon: 'stamp-icon w-14 h-14 rounded-full bg-accent text-on-accent flex items-center justify-center',
+          status: 'stamp-status font-label text-label-sm text-light-on-surface-variant'
+        },
+        green: {
+          card: 'stamp-card rounded-lg bg-park-green-soft p-gutter-md border-2 border-park-green flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change',
+          icon: 'stamp-icon w-14 h-14 rounded-full bg-park-green text-light-on-primary flex items-center justify-center',
+          status: 'stamp-status font-label text-label-sm text-light-on-surface-variant'
+        },
+        blue: {
+          card: 'stamp-card rounded-lg bg-light-primary-container p-gutter-md border-2 border-light-primary flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change',
+          icon: 'stamp-icon w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center',
+          status: 'stamp-status font-label text-label-sm text-light-primary'
+        },
+        red: {
+          card: 'stamp-card rounded-lg bg-red-50 p-gutter-md border-2 border-red-500 flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change',
+          icon: 'stamp-icon w-14 h-14 rounded-full bg-red-600 text-white flex items-center justify-center',
+          status: 'stamp-status font-label text-label-sm text-red-700'
+        }
+      };
+
+      function updateProgress() {
+        var count = 0;
+        cards.forEach(function (c) {
+          if (c.getAttribute('data-collected') === 'true') count++;
+        });
+        if (progressEl) progressEl.textContent = count + ' / 4 완료';
+        if (scanBtn && count === 4) {
+          var lbl = scanBtn.querySelector('[data-design-text-token="label-lg"]');
+          if (lbl) lbl.textContent = '모든 스탬프 완료!';
+        }
+      }
+
+      function collectCard(card) {
+        if (card.getAttribute('data-collected') === 'true') return;
+        card.setAttribute('data-collected', 'true');
+        var zone = card.getAttribute('data-stamp') || 'blue';
+        var theme = collectedStyles[zone] || collectedStyles.blue;
+        card.className = theme.card;
+        var iconBox = card.querySelector('.stamp-icon');
+        if (iconBox) {
+          iconBox.className = theme.icon;
+          var glyph = iconBox.querySelector('.material-symbols-outlined');
+          if (glyph) {
+            glyph.textContent = 'verified';
+            glyph.style.fontVariationSettings = "'FILL' 1";
+          }
+        }
+        var status = card.querySelector('.stamp-status');
+        if (status) {
+          status.textContent = '획득 완료';
+          status.className = theme.status;
+        }
+        updateProgress();
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          collectCard(card);
+        });
+      });
+
+      if (scanBtn) {
+        scanBtn.addEventListener('click', function () {
+          for (var i = 0; i < cards.length; i++) {
+            if (cards[i].getAttribute('data-collected') !== 'true') {
+              collectCard(cards[i]);
+              break;
+            }
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
