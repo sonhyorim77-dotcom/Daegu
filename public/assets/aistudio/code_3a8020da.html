@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대구대공원 — 나만의 추천 산책 코스</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-blue': '#78B4E8',
+        'sky-blue-soft': '#E8F2FF',
+        'park-green': '#79B34B',
+        'park-green-soft': '#EBF5E0',
+        'accent': '#ED8739',
+        'on-accent': '#191C20',
+        'accent-soft': '#FFEDE4',
+        'light-primary': '#1D71AC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F2FF',
+        'light-on-primary-container': '#003354',
+        'light-surface': '#FAFAF7',
+        'light-on-surface': '#191C20',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EFF1F6',
+        'light-on-surface-variant': '#44474B',
+        'light-outline': '#74777C',
+        'light-outline-variant': '#DCE3ED',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jua"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <main class="min-h-[884px] w-full max-w-[390px] mx-auto flex flex-col justify-between bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Sticky Top Brand Bar -->
+    <header class="sticky top-0 z-30 w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+      <a href="../01-splash/Splash.html" class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPzWDMZUkObm6FPGI3hNDvKUgTPBhM7FCWfDltrrMDZixDs5RVq4ZWEG3JHi7C5zUxrSAPVbfJFZOhrGOFGf2m8thqjM-dn6eONZfcNl_toJsGkgSu0TAtVinlCNkqFiqbJbVo_C9hkD6NTuV8AuvZOZyjyE72X9vDhiVED8kV4bQflHqJjuq-QCDl_mVsQEXrPSh3LwR1XCK04HIXDVaLu2l4g3O-KNJKUVaom-D49Avllv3GwQ" alt="대구대공원 로고" class="w-7 h-7 object-contain block shrink-0">
+        <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">대구대공원</span>
+      </a>
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">추천 코스</span>
+    </header>
+
+    <!-- Top Illustrated Park Map (based on reference layout) -->
+    <section class="relative w-full h-[460px] overflow-hidden bg-park-green-soft" aria-label="대구대공원 일러스트 안내 지도">
+      <!-- Illustrated Park Map Background Image -->
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyy9FDRESlUuJ2rt1EEmqtYQA33NSNtXpi0fe8HhUzonWpdMxam6bTaS6cfbMV1xqNaKcbh9oEPEVxCgcmC2Z1qcmN3bqA3JkzYpgBso3tD4vDf99VXrY_G9UrFeO-rxd8xEY8Q-N9MHnTDH4OrNBPoZx2mj5TbeLuAcL-F9n11hXpV9UnM3P3cdwPPqls9gBPwPkcLmynYrErLO8Xo4_dW9kCTvauwaSXmIDsUkyiOKmBH7lIRHCzG86dn_C648Y" alt="대구대공원 일러스트 안내 지도" class="w-full h-full object-cover block">
+      <!-- Transparent SVG Overlay for Orange Dotted Recommended Walking Route -->
+      <svg viewBox="0 0 390 460" class="absolute inset-0 w-full h-full pointer-events-none" role="img" aria-label="입구에서 웰컴센터, 그린밸리, 블루밸리, 레드밸리로 이어지는 주황색 점선 산책 코스">
+        <path id="course-route-path" d="M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100" fill="none" stroke="#ED8739" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="0 11"></path>
+      </svg>
+
+      <!-- Top-right Skip Pill -->
+      <a href="../05-park-map/ParkMap.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="absolute top-gutter-md right-gutter-md z-10 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm shadow-sm border border-light-outline-variant hover:bg-light-surface-container">
+        <span data-design-text-token="label-sm">건너뛰기</span>
+      </a>
+
+      <!-- Map Area Labels (all 9 required areas) -->
+      <!-- 1. 레드밸리 -->
+      <div class="absolute top-gutter-md left-gutter-md px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center">
+        <div class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-red-600"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">레드밸리</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">맹수류</span>
+      </div>
+
+      <!-- 2. 블루밸리 -->
+      <div class="absolute top-gutter-sm left-36 px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center">
+        <div class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">블루밸리</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">조류·습지</span>
+      </div>
+
+      <!-- 3. 그린밸리 -->
+      <div class="absolute top-20 right-gutter-md px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center">
+        <div class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-park-green"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">그린밸리</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">초식동물</span>
+      </div>
+
+      <!-- 4. 중앙 호수 -->
+      <div class="absolute top-44 left-40 pointer-events-none">
+        <span class="font-title text-body-sm font-bold text-light-on-primary-container" data-design-text-token="body-sm">중앙 호수</span>
+      </div>
+
+      <!-- 5. 동물의 왕국 -->
+      <div class="absolute top-44 left-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">동물의 왕국</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant pl-gutter-sm" data-design-text-token="label-sm">어린이 놀이터</span>
+      </div>
+
+      <!-- 6. 휴레스트존 -->
+      <div class="absolute top-48 right-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center">
+        <div class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-park-green"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">휴레스트존</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">숲속 휴식</span>
+      </div>
+
+      <!-- 7. 반려동물 테마파크 -->
+      <div class="absolute top-72 left-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">반려동물 테마파크</span>
+        </div>
+        <span class="block font-label text-label-sm text-light-on-surface-variant pl-gutter-sm" data-design-text-token="label-sm">반려동물 전용</span>
+      </div>
+
+      <!-- 8. 웰컴센터 -->
+      <div class="absolute top-80 left-36 px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent shadow-sm">
+        <span class="font-title text-body-sm font-bold" data-design-text-token="body-sm">웰컴센터</span>
+      </div>
+
+      <!-- 9. 입구 -->
+      <div class="absolute top-96 left-44 w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-accent flex items-center justify-center shadow-sm">
+        <span class="font-title text-body-sm font-bold" data-design-text-token="body-sm">입구</span>
+      </div>
+    </section>
+
+    <!-- Bottom Personalized Recommendation & Orange Start CTA -->
+    <section class="w-full px-page-margin py-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md bg-light-surface">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="course-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-accent-soft text-on-accent font-label text-label-sm" data-design-text-token="label-sm">맞춤 추천 · 약 1시간</span>
+        </div>
+        <h1 id="course-title" class="font-headline text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+          나만의 추천 산책 코스가<br>준비되었어요!
+        </h1>
+        <p id="course-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          입구와 웰컴센터에서 출발해 그린밸리, 블루밸리, 레드밸리를 차례로 둘러보는 대표 코스예요.
+        </p>
+      </div>
+
+      <!-- Page Indicator Dots & Orange "시작하기" Button -->
+      <footer class="w-full flex items-center justify-between pt-gutter-sm">
+        <div class="flex items-center gap-gutter-sm" aria-label="온보딩 3단계 중 3단계">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+          <span class="w-6 h-2.5 rounded-full bg-light-primary"></span>
+        </div>
+
+        <!-- COMPONENT: button-accent -->
+        <a id="start-tour-btn" href="../05-park-map/ParkMap.html" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+          <span data-design-text-token="label-lg">시작하기</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var companion = 'family';
+      var duration = '1h';
+      try {
+        companion = localStorage.getItem('dgp_companion') || 'family';
+        duration = localStorage.getItem('dgp_duration') || '1h';
+      } catch (e) {}
+
+      var durationLabels = {
+        '30m': '가볍게 30분',
+        '1h': '알차게 1시간',
+        '2h': '여유롭게 2시간 이상'
+      };
+
+      var fullLoopPath = 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100 C112 118, 122 128, 110 156 C98 184, 95 216, 98 248 C102 280, 122 308, 156 320 C172 325, 184 326, 195 326';
+
+      var courses = {
+        '30m': {
+          'family': {
+            title: '아이와 가볍게 걷는\n웰컴·놀이터 단거리 코스',
+            desc: '입구와 웰컴센터에서 출발해 중앙 호수 서쪽 산책로와 동물의 왕국을 가볍게 둘러보는 30분 코스예요.',
+            path: 'M195 402 L195 326 C158 324, 124 306, 106 276 C94 252, 95 224, 100 198'
+          },
+          'friends': {
+            title: '호수와 숲길을 가볍게 걷는\n30분 힐링 포토 코스',
+            desc: '입구와 웰컴센터에서 출발해 중앙 호수 동쪽 산책로와 휴레스트존을 따라 가볍게 산책해요.',
+            path: 'M195 402 L195 326 C246 324, 282 294, 288 244 C291 224, 298 214, 308 210'
+          },
+          'pet': {
+            title: '반려동물과 가볍게 뛰노는\n테마파크 30분 코스',
+            desc: '입구와 웰컴센터에서 바로 이어지는 반려동물 테마파크와 중앙 호수 남쪽 산책로를 가볍게 걸어요.',
+            path: 'M195 402 L195 326 C162 324, 134 316, 114 298 C104 288, 98 276, 98 264'
+          },
+          'alone': {
+            title: '혼자서 조용히 쉬어가는\n휴레스트·호수 30분 코스',
+            desc: '입구와 웰컴센터를 지나 중앙 호수 남동쪽 숲길과 휴레스트존에서 여유롭게 휴식해요.',
+            path: 'M195 402 L195 326 C246 324, 282 294, 288 244 C290 222, 290 202, 286 186'
+          }
+        },
+        '1h': {
+          'family': {
+            title: '아이와 함께 즐기는\n동물원 대표 밸리 코스',
+            desc: '입구와 웰컴센터에서 출발해 그린밸리, 블루밸리, 레드밸리를 차례로 둘러보는 1시간 핵심 코스예요.',
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100'
+          },
+          'friends': {
+            title: '친구·연인과 함께 걷는\n호수·밸리 1시간 코스',
+            desc: '휴레스트존과 그린밸리, 블루밸리를 거쳐 중앙 호수 전망을 따라 걷는 포토 스팟 중심 코스예요.',
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112'
+          },
+          'pet': {
+            title: '반려동물과 함께 걷는\n테마파크·호수숲 1시간 코스',
+            desc: '반려동물 테마파크에서 출발해 동물의 왕국 앞 숲길과 중앙 호수, 휴레스트존까지 이어지는 코스예요.',
+            path: 'M195 402 L195 326 C158 324, 124 306, 106 276 C94 248, 95 212, 102 178 C112 142, 144 116, 195 112 C242 112, 274 134, 286 178 C291 200, 290 224, 286 244'
+          },
+          'alone': {
+            title: '혼자서 여유롭게 걷는\n숲속 힐링 1시간 코스',
+            desc: '웰컴센터를 지나 휴레스트존과 그린밸리, 블루밸리의 고요한 호수 길을 천천히 산책해요.',
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C176 112, 162 116, 152 120'
+          }
+        },
+        '2h': {
+          'family': {
+            title: '아이와 하루 종일 즐기는\n대구대공원 전 구역 풀코스',
+            desc: '휴레스트존·그린·블루·레드밸리부터 동물의 왕국과 반려동물 테마파크까지 공원 전체를 크게 한 바퀴 돌아요.',
+            path: fullLoopPath
+          },
+          'friends': {
+            title: '전 구역 포토 스팟을 도는\n대구대공원 2시간 풀코스',
+            desc: '휴레스트존·그린·블루·레드밸리·동물의 왕국·반려동물 테마파크까지 모든 구역을 여유롭게 일주해요.',
+            path: fullLoopPath
+          },
+          'pet': {
+            title: '반려동물과 공원 한 바퀴\n전 구역 여유 산책 풀코스',
+            desc: '반려동물 테마파크와 중앙 호수, 휴레스트존·그린·블루·레드밸리·동물의 왕국을 크게 한 바퀴 산책해요.',
+            path: fullLoopPath
+          },
+          'alone': {
+            title: '사계절 숲과 호수를 만나는\n대구대공원 일주 힐링 풀코스',
+            desc: '휴레스트존·그린·블루·레드밸리·동물의 왕국·반려동물 테마파크까지 전 구역을 천천히 한 바퀴 걸어요.',
+            path: fullLoopPath
+          }
+        }
+      };
+
+      var durationGroup = courses[duration] || courses['1h'];
+      var selectedCourse = durationGroup[companion] || durationGroup['family'];
+
+      var badgeEl = document.getElementById('course-badge');
+      var titleEl = document.getElementById('course-title');
+      var descEl = document.getElementById('course-desc');
+      var routePathEl = document.getElementById('course-route-path');
+
+      if (badgeEl) badgeEl.textContent = '맞춤 추천 · ' + (durationLabels[duration] || '알차게 1시간');
+      if (titleEl) titleEl.innerHTML = selectedCourse.title.replace('\n', '<br>');
+      if (descEl) descEl.textContent = selectedCourse.desc;
+      if (routePathEl) routePathEl.setAttribute('d', selectedCourse.path);
+
+      var startBtn = document.getElementById('start-tour-btn');
+      if (startBtn) {
+        startBtn.addEventListener('click', function () {
+          var label = startBtn.querySelector('[data-design-text-token="label-lg"]');
+          if (label) label.textContent = '안내 시작됨!';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

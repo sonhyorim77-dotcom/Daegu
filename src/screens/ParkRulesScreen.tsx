@@ -20,11 +20,8 @@ export function ParkRulesScreen({ onClose }: ParkRulesScreenProps) {
             src={DAEGU_EMBLEM_URL}
             alt="대구대공원 로고"
             fallbackType="emblem"
-            className="w-7 h-7 object-contain block shrink-0"
+            className="h-7 w-auto object-contain block shrink-0"
           />
-          <span className="font-title text-title-md text-light-primary whitespace-nowrap">
-            대구대공원
-          </span>
         </button>
         <button
           type="button"

@@ -13,14 +13,11 @@ import type {
   ZoneKey,
 } from '../types/park';
 
-export const DAEGU_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAMkZ8S0CPMYxJBmHzJLT7V5SLlr49zoh5C8ek_VuFH5qoDXyiuq2_4J-HgmPei8VpJL_Byt8Q-2dLENC1qgXAU80UyoOcYWUULzvqHOCTkSn-nnlZTAlKtf2UcNMUWEi5snnNnlqmB5m0K8T9Zu-Z_V99WLNmq1iyHlryI6xNcJWudD02pmL6YBMdWwuTiFoUjweU-6O1wO1L9VkGSE98uZlsCMTfdY8cLCeQwtfPy28-JsTk';
+export const DAEGU_LOGO_URL = '/assets/aistudio/image_2e88c054.png';
 
-export const DAEGU_EMBLEM_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCPzWDMZUkObm6FPGI3hNDvKUgTPBhM7FCWfDltrrMDZixDs5RVq4ZWEG3JHi7C5zUxrSAPVbfJFZOhrGOFGf2m8thqjM-dn6eONZfcNl_toJsGkgSu0TAtVinlCNkqFiqbJbVo_C9hkD6NTuV8AuvZOZyjyE72X9vDhiVED8kV4bQflHqJjuq-QCDl_mVsQEXrPSh3LwR1XCK04HIXDVaLu2l4g3O-KNJKUVaom-D49Avllv3GwQ';
+export const DAEGU_EMBLEM_URL = '/assets/aistudio/image_68a03634.png';
 
-export const PARK_MAP_ILLUSTRATION_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDyy9FDRESlUuJ2rt1EEmqtYQA33NSNtXpi0fe8HhUzonWpdMxam6bTaS6cfbMV1xqNaKcbh9oEPEVxCgcmC2Z1qcmN3bqA3JkzYpgBso3tD4vDf99VXrY_G9UrFeO-rxd8xEY8Q-N9MHnTDH4OrNBPoZx2mj5TbeLuAcL-F9n11hXpV9UnM3P3cdwPPqls9gBPwPkcLmynYrErLO8Xo4_dW9kCTvauwaSXmIDsUkyiOKmBH7lIRHCzG86dn_C648Y';
+export const PARK_MAP_ILLUSTRATION_URL = '/assets/aistudio/image_87b38c7f.png';
 
 export const COMPANION_OPTIONS: CompanionOption[] = [
   {

@@ -1,0 +1,423 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대구대공원</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="대구대공원">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="apple-touch-icon" href="../../images/daegu-emblem.png">
+  <link rel="icon" type="image/png" href="../../images/daegu-emblem.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-blue': '#78B4E8',
+        'sky-blue-soft': '#E8F2FF',
+        'park-green': '#79B34B',
+        'park-green-soft': '#EBF5E0',
+        'accent': '#ED8739',
+        'on-accent': '#191C20',
+        'accent-soft': '#FFEDE4',
+        'light-primary': '#1D71AC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F2FF',
+        'light-on-primary-container': '#003354',
+        'light-surface': '#FAFAF7',
+        'light-on-surface': '#191C20',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EFF1F6',
+        'light-on-surface-variant': '#44474B',
+        'light-outline': '#74777C',
+        'light-outline-variant': '#DCE3ED',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jua"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <main class="min-h-[884px] w-full max-w-[390px] mx-auto flex flex-col bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Compact App Header + Category Filter Pills -->
+    <header class="sticky top-0 z-30 w-full px-gutter-md pt-gutter-md pb-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPzWDMZUkObm6FPGI3hNDvKUgTPBhM7FCWfDltrrMDZixDs5RVq4ZWEG3JHi7C5zUxrSAPVbfJFZOhrGOFGf2m8thqjM-dn6eONZfcNl_toJsGkgSu0TAtVinlCNkqFiqbJbVo_C9hkD6NTuV8AuvZOZyjyE72X9vDhiVED8kV4bQflHqJjuq-QCDl_mVsQEXrPSh3LwR1XCK04HIXDVaLu2l4g3O-KNJKUVaom-D49Avllv3GwQ" alt="대구대공원 로고" class="w-8 h-8 object-contain block shrink-0">
+          <h1 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">대구대공원 안내</h1>
+        </div>
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <a href="../07-park-rules/ParkRules.html" aria-label="운영 시간 및 관람 예절" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">info</span>
+          </a>
+          <a href="../04-recommended-course/RecommendedCourse.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-sm">코스 변경</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Filter Chips -->
+      <nav class="flex items-center gap-gutter-sm" aria-label="구역 필터">
+        <button type="button" data-filter="all" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm">전체</span>
+        </button>
+        <button type="button" data-filter="zoo" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-sm">동물원</span>
+        </button>
+        <button type="button" data-filter="rest" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-sm">휴식·놀이</span>
+        </button>
+        <button type="button" data-filter="pet" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-sm">반려동물</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Interactive Illustrated Park Map -->
+    <section class="relative w-full h-[460px] overflow-hidden bg-park-green-soft" aria-label="대구대공원 실시간 안내 지도">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyy9FDRESlUuJ2rt1EEmqtYQA33NSNtXpi0fe8HhUzonWpdMxam6bTaS6cfbMV1xqNaKcbh9oEPEVxCgcmC2Z1qcmN3bqA3JkzYpgBso3tD4vDf99VXrY_G9UrFeO-rxd8xEY8Q-N9MHnTDH4OrNBPoZx2mj5TbeLuAcL-F9n11hXpV9UnM3P3cdwPPqls9gBPwPkcLmynYrErLO8Xo4_dW9kCTvauwaSXmIDsUkyiOKmBH7lIRHCzG86dn_C648Y" alt="대구대공원 일러스트 안내 지도" class="w-full h-full object-cover block">
+      <svg viewBox="0 0 390 460" class="absolute inset-0 w-full h-full pointer-events-none" role="img" aria-label="대구대공원 전체 구역 및 산책 경로 지도">
+        <path id="park-route-path" d="M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100" fill="none" stroke="#ED8739" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="0 11"></path>
+      </svg>
+
+      <!-- Interactive Zone Pins -->
+      <button type="button" data-zone="red" data-cat="zoo" class="zone-pin absolute top-gutter-md left-gutter-md px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-red-600"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">레드밸리</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">맹수류</span>
+      </button>
+
+      <button type="button" data-zone="blue" data-cat="zoo" class="zone-pin absolute top-gutter-sm left-36 px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">블루밸리</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">조류·습지</span>
+      </button>
+
+      <button type="button" data-zone="green" data-cat="zoo" class="zone-pin absolute top-20 right-gutter-md px-gutter-sm py-gutter-xs rounded-md bg-light-primary-container shadow-sm border-2 border-light-primary text-center transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-park-green"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-primary-container" data-design-text-token="body-sm">그린밸리</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">초식동물</span>
+      </button>
+
+      <div class="absolute top-44 left-40 pointer-events-none">
+        <span class="font-title text-body-sm font-bold text-light-on-primary-container" data-design-text-token="body-sm">중앙 호수</span>
+      </div>
+
+      <button type="button" data-zone="kingdom" data-cat="rest" class="zone-pin absolute top-44 left-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-left transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">동물의 왕국</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant pl-gutter-sm" data-design-text-token="label-sm">어린이 놀이터</span>
+      </button>
+
+      <button type="button" data-zone="hurest" data-cat="rest" class="zone-pin absolute top-48 right-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-center transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center justify-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-park-green"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">휴레스트존</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">숲속 휴식</span>
+      </button>
+
+      <button type="button" data-zone="pet" data-cat="pet" class="zone-pin absolute top-72 left-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low shadow-sm border border-light-outline-variant text-left transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+          <span class="font-title text-body-sm font-bold text-light-on-surface" data-design-text-token="body-sm">반려동물 테마파크</span>
+        </span>
+        <span class="block font-label text-label-sm text-light-on-surface-variant pl-gutter-sm" data-design-text-token="label-sm">반려동물 전용</span>
+      </button>
+
+      <button type="button" data-zone="welcome" data-cat="rest" class="zone-pin absolute top-80 left-36 px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent shadow-sm transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="font-title text-body-sm font-bold" data-design-text-token="body-sm">웰컴센터</span>
+      </button>
+
+      <div class="absolute top-96 left-44 w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-accent flex items-center justify-center shadow-sm">
+        <span class="font-title text-body-sm font-bold" data-design-text-token="body-sm">입구</span>
+      </div>
+
+      <!-- Current Location Pill -->
+      <div class="absolute bottom-gutter-sm left-gutter-md px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-xs">
+        <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">현재 위치 · 웰컴센터 부근</span>
+      </div>
+
+      <!-- Stamp Tour Shortcut Pill -->
+      <a href="../08-stamp-tour/StampTour.html" class="absolute bottom-gutter-sm right-gutter-md px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent shadow-sm flex items-center gap-gutter-xs transition-transform duration-state-change ease-state-change hover:scale-105">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">qr_code_2</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">스탬프 투어</span>
+      </a>
+    </section>
+
+    <!-- Bottom Active Zone Sheet -->
+    <section class="w-full px-page-margin py-gutter-md flex-1 flex flex-col justify-between gap-gutter-md bg-light-surface-container-low rounded-t-lg border-t border-light-outline-variant">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="zone-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-park-green-soft text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">초식동물 · 도보 약 8분</span>
+          <a href="../06-zone-detail/ZoneDetail.html" id="zone-step" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">상세 정보 보기 →</a>
+        </div>
+        <h2 id="zone-title" class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">그린밸리</h2>
+        <p id="zone-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          기린, 코끼리, 얼룩말 등 초식동물들이 넓은 초원을 거니는 대표 구역이에요.
+        </p>
+      </div>
+
+      <div class="w-full flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-secondary -->
+        <button id="next-stop-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg border border-light-outline-variant shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">다음 구역</span>
+        </button>
+
+        <!-- COMPONENT: button-accent -->
+        <button id="guide-btn" type="button" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="flex-[1.4] inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent text-on-accent font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">navigation</span>
+          <span data-design-text-token="label-lg">길 안내 시작</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var zones = {
+        green: {
+          title: '그린밸리',
+          badge: '초식동물 · 도보 약 8분',
+          detailUrl: '../06-zone-detail/ZoneDetail.html',
+          desc: '기린, 코끼리, 얼룩말 등 초식동물들이 넓은 초원을 거니는 대표 구역이에요.'
+        },
+        blue: {
+          title: '블루밸리',
+          badge: '조류·습지 · 도보 약 14분',
+          detailUrl: '../10-blue-valley/BlueValley.html',
+          desc: '중앙 호수와 이어진 습지 생태관에서 다양한 물새와 조류를 가까이서 관찰해요.'
+        },
+        red: {
+          title: '레드밸리',
+          badge: '맹수류 · 도보 약 20분',
+          detailUrl: '../09-red-valley/RedValley.html',
+          desc: '호랑이, 사자 등 대형 맹수들의 역동적인 모습을 만날 수 있는 인기 구역이에요.'
+        },
+        hurest: {
+          title: '휴레스트존',
+          badge: '숲속 휴식 · 도보 약 6분',
+          detailUrl: '../11-hurest-zone/HurestZone.html',
+          desc: '울창한 나무 그늘 아래 벤치와 쉼터가 마련된 조용한 숲속 힐링 공간이에요.'
+        },
+        kingdom: {
+          title: '동물의 왕국',
+          badge: '어린이 놀이터 · 도보 약 10분',
+          detailUrl: '../12-animal-kingdom/AnimalKingdom.html',
+          desc: '아이들이 뛰어놀 수 있는 동물 테마 놀이터와 가족 휴게 공간이 있어요.'
+        },
+        pet: {
+          title: '반려동물 테마파크',
+          badge: '반려동물 전용 · 도보 약 5분',
+          detailUrl: '../13-pet-park/PetPark.html',
+          desc: '반려견과 함께 목줄 없이 안전하게 뛰어놀 수 있는 전용 잔디 마당이에요.'
+        },
+        welcome: {
+          title: '웰컴센터',
+          badge: '안내·편의시설 · 도보 1분',
+          detailUrl: '../07-park-rules/ParkRules.html',
+          desc: '유모차·휠체어 대여, 수유실, 물품보관함과 공원 안내 데스크가 있어요.'
+        }
+      };
+
+      var companion = 'family';
+      var duration = '1h';
+      try {
+        companion = localStorage.getItem('dgp_companion') || 'family';
+        duration = localStorage.getItem('dgp_duration') || '1h';
+      } catch (e) {}
+
+      var fullLoopPath = 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100 C112 118, 122 128, 110 156 C98 184, 95 216, 98 248 C102 280, 122 308, 156 320 C172 325, 184 326, 195 326';
+
+      var routeConfigs = {
+        '30m': {
+          'family': {
+            order: ['welcome', 'kingdom'],
+            path: 'M195 402 L195 326 C158 324, 124 306, 106 276 C94 252, 95 224, 100 198'
+          },
+          'friends': {
+            order: ['welcome', 'hurest'],
+            path: 'M195 402 L195 326 C246 324, 282 294, 288 244 C291 224, 298 214, 308 210'
+          },
+          'pet': {
+            order: ['welcome', 'pet'],
+            path: 'M195 402 L195 326 C162 324, 134 316, 114 298 C104 288, 98 276, 98 264'
+          },
+          'alone': {
+            order: ['welcome', 'hurest'],
+            path: 'M195 402 L195 326 C246 324, 282 294, 288 244 C290 222, 290 202, 286 186'
+          }
+        },
+        '1h': {
+          'family': {
+            order: ['green', 'blue', 'red'],
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C164 112, 146 124, 128 118 C116 112, 108 106, 98 100'
+          },
+          'friends': {
+            order: ['hurest', 'green', 'blue'],
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112'
+          },
+          'pet': {
+            order: ['pet', 'kingdom', 'hurest'],
+            path: 'M195 402 L195 326 C158 324, 124 306, 106 276 C94 248, 95 212, 102 178 C112 142, 144 116, 195 112 C242 112, 274 134, 286 178 C291 200, 290 224, 286 244'
+          },
+          'alone': {
+            order: ['hurest', 'green', 'blue'],
+            path: 'M195 402 L195 326 C248 324, 282 294, 288 242 C292 204, 290 176, 272 146 C254 124, 232 114, 195 112 C176 112, 162 116, 152 120'
+          }
+        },
+        '2h': {
+          'family': { order: ['hurest', 'green', 'blue', 'red', 'kingdom', 'pet'], path: fullLoopPath },
+          'friends': { order: ['hurest', 'green', 'blue', 'red', 'kingdom', 'pet'], path: fullLoopPath },
+          'pet': { order: ['pet', 'kingdom', 'red', 'blue', 'green', 'hurest'], path: fullLoopPath },
+          'alone': { order: ['hurest', 'green', 'blue', 'red', 'kingdom', 'pet'], path: fullLoopPath }
+        }
+      };
+
+      var activeDurationGroup = routeConfigs[duration] || routeConfigs['1h'];
+      var activeConfig = activeDurationGroup[companion] || activeDurationGroup['family'];
+      var routeOrder = activeConfig.order;
+      var currentIdx = 0;
+
+      var parkRoutePathEl = document.getElementById('park-route-path');
+      if (parkRoutePathEl) parkRoutePathEl.setAttribute('d', activeConfig.path);
+
+      var titleEl = document.getElementById('zone-title');
+      var badgeEl = document.getElementById('zone-badge');
+      var stepEl = document.getElementById('zone-step');
+      var descEl = document.getElementById('zone-desc');
+      var pins = document.querySelectorAll('.zone-pin');
+      var chips = document.querySelectorAll('.filter-chip');
+
+      function selectZone(key) {
+        var data = zones[key];
+        if (!data) return;
+        if (titleEl) titleEl.textContent = data.title;
+        if (badgeEl) badgeEl.textContent = data.badge;
+        if (stepEl && data.detailUrl) stepEl.setAttribute('href', data.detailUrl);
+        if (descEl) descEl.textContent = data.desc;
+
+        pins.forEach(function (pin) {
+          if (pin.getAttribute('data-zone') === 'welcome') return;
+          var active = pin.getAttribute('data-zone') === key;
+          if (active) {
+            pin.classList.add('border-2', 'border-light-primary', 'bg-light-primary-container');
+            pin.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+          } else {
+            pin.classList.remove('border-2', 'border-light-primary', 'bg-light-primary-container');
+            pin.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+          }
+        });
+      }
+
+      selectZone(routeOrder[0]);
+
+      pins.forEach(function (pin) {
+        pin.addEventListener('click', function () {
+          selectZone(pin.getAttribute('data-zone'));
+        });
+      });
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var isMe = c === chip;
+            c.className = isMe
+              ? 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change'
+              : 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container';
+          });
+          pins.forEach(function (pin) {
+            var cat = pin.getAttribute('data-cat');
+            if (filter === 'all' || cat === filter) {
+              pin.classList.remove('opacity-40');
+            } else {
+              pin.classList.add('opacity-40');
+            }
+          });
+        });
+      });
+
+      var nextStopBtn = document.getElementById('next-stop-btn');
+      if (nextStopBtn) {
+        nextStopBtn.addEventListener('click', function () {
+          currentIdx = (currentIdx + 1) % routeOrder.length;
+          selectZone(routeOrder[currentIdx]);
+        });
+      }
+
+      var guideBtn = document.getElementById('guide-btn');
+      if (guideBtn) {
+        guideBtn.addEventListener('click', function () {
+          var lbl = guideBtn.querySelector('[data-design-text-token="label-lg"]');
+          if (lbl) lbl.textContent = '음성 안내 중';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
