@@ -13,7 +13,7 @@ import type {
   ZoneKey,
 } from '../types/park';
 
-export const DAEGU_LOGO_URL = '/assets/aistudio/image_2e88c054.png';
+export const DAEGU_LOGO_URL = '/assets/aistudio/_________________24e630aa.png';
 
 export const DAEGU_EMBLEM_URL = '/assets/aistudio/image_68a03634.png';
 
