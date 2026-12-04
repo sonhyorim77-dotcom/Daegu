@@ -174,10 +174,9 @@ export default function App() {
     navigate('map');
   };
 
-  const handleCollectStamp = (id: StampId) => {
+  const handleToggleStamp = (id: StampId) => {
     setStamps((prev) => {
-      if (prev[id]) return prev;
-      const next = { ...prev, [id]: true };
+      const next = { ...prev, [id]: !prev[id] };
       try {
         localStorage.setItem('dgp_stamps', JSON.stringify(next));
       } catch {
@@ -253,7 +252,7 @@ export default function App() {
         {screen === 'stamp-tour' && (
           <StampTourScreen
             stamps={stamps}
-            onCollectStamp={handleCollectStamp}
+            onToggleStamp={handleToggleStamp}
             onResetStamps={handleResetStamps}
             onBackToMap={() => navigate('map')}
           />

@@ -5,14 +5,14 @@ import { ParkImage } from '../components/ParkImage';
 
 interface StampTourScreenProps {
   stamps: Record<StampId, boolean>;
-  onCollectStamp: (id: StampId) => void;
+  onToggleStamp: (id: StampId) => void;
   onResetStamps: () => void;
   onBackToMap: () => void;
 }
 
 export function StampTourScreen({
   stamps,
-  onCollectStamp,
+  onToggleStamp,
   onResetStamps,
   onBackToMap,
 }: StampTourScreenProps) {
@@ -22,7 +22,7 @@ export function StampTourScreen({
   const handleScanNext = () => {
     const nextPending = STAMP_ZONES.find((zone) => !stamps[zone.id]);
     if (nextPending) {
-      onCollectStamp(nextPending.id);
+      onToggleStamp(nextPending.id);
     }
   };
 
@@ -75,11 +75,11 @@ export function StampTourScreen({
               <button
                 key={zone.id}
                 type="button"
-                onClick={() => onCollectStamp(zone.id)}
+                onClick={() => onToggleStamp(zone.id)}
                 aria-pressed={collected}
                 className={
                   collected
-                    ? `rounded-lg p-gutter-md flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change ${zone.collectedCardClass}`
+                    ? `rounded-lg p-gutter-md flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change cursor-pointer ${zone.collectedCardClass}`
                     : `rounded-lg bg-light-surface-container-low p-gutter-md border border-light-outline-variant flex flex-col items-center gap-gutter-sm text-center transition-colors duration-state-change ease-state-change cursor-pointer ${zone.pendingHoverBorderClass}`
                 }
               >
